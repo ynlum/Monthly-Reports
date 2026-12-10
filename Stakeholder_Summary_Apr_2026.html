@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Y.N. Lum Investment Inc. — April</title>
+  <style>
+    :root { --bg: #f6f7f9; --surface: #ffffff; --text: #1a202c; --muted: #64748b; --border: #e2e8f0; --accent: #0f4c81; --accent-soft: #eff6ff; --green: #0f766e; --green-soft: #f0fdfa; --amber: #b45309; --amber-soft: #fffbeb; --red: #b91c1c; --red-soft: #fef2f2; }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 32px 20px; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.5; }
+    .container { max-width: 980px; margin: 0 auto; }
+    header { background: linear-gradient(135deg, #0f4c81 0%, #1e3a5f 100%); color: #ffffff; padding: 28px 32px; border-radius: 14px; margin-bottom: 24px; display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 16px; }
+    header h1 { margin: 0; font-size: 32px; font-weight: 800; letter-spacing: -0.02em; }
+    .as-of { background: rgba(255, 255, 255, 0.14); padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 600; letter-spacing: 0.02em; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 24px; }
+    .kpi { background: var(--surface); border: 1px solid var(--border); border-top: 4px solid var(--accent); border-radius: 12px; padding: 14px 12px; box-shadow: 0 2px 4px rgba(15, 23, 42, 0.05); }
+    .kpi-green { border-top-color: #059669; background: linear-gradient(180deg, #ecfdf5 0%, #ffffff 45%); }
+    .kpi-green .kpi-value { color: #047857; }
+    .kpi-amber { border-top-color: #d97706; background: linear-gradient(180deg, #fffbeb 0%, #ffffff 45%); }
+    .kpi-amber .kpi-value { color: #b45309; }
+    .kpi-rose { border-top-color: #e11d48; background: linear-gradient(180deg, #fff1f2 0%, #ffffff 45%); }
+    .kpi-rose .kpi-value { color: #be123c; }
+    .kpi-label { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 6px; }
+    .kpi-value { font-size: 19px; font-weight: 700; color: var(--text); }
+    .kpi-sub { font-size: 12px; color: var(--muted); margin-top: 4px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 22px 24px; margin-bottom: 20px; box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04); }
+    .card-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; padding-bottom: 10px; border-bottom: 1px solid var(--border); }
+    .card-header h2 { margin: 0; font-size: 16px; font-weight: 700; color: var(--accent); }
+    table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+    th { text-align: left; font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); padding: 8px 10px; border-bottom: 1px solid var(--border); }
+    td { padding: 10px; border-bottom: 1px solid #f1f5f9; vertical-align: top; }
+    tr:last-child td { border-bottom: none; }
+    .num { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; white-space: nowrap; }
+    .total-row td { border-top: 2px solid var(--border); font-weight: 700; }
+    .badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 600; white-space: nowrap; }
+    .badge-blue { background: var(--accent-soft); color: var(--accent); }
+    @media print { body { background: #ffffff; padding: 0; -webkit-print-color-adjust: exact; print-color-adjust: exact; } .kpi, tr { break-inside: avoid; } .card { box-shadow: none; } }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div><h1>Y.N. Lum Investment Inc. — April</h1></div>
+      <div class="as-of">As of Apr 30, 2026</div>
+    </header>
+    <section class="kpi-grid">
+      <div class="kpi kpi-green">
+        <div class="kpi-label">Rent Collected</div>
+        <div class="kpi-value" style="font-size: 28px;">$12,200</div>
+        <div class="kpi-sub">Waialae: $0 • Keeaumoku: $0 • Kaaha: $12,200</div>
+      </div>
+      <div class="kpi kpi-green">
+        <div class="kpi-label">Net Income</div>
+        <div class="kpi-value" style="font-size: 28px;">$7,140</div>
+        <div class="kpi-sub">YTD Net: $20,811</div>
+      </div>
+      <div class="kpi kpi-rose">
+        <div class="kpi-label">Total Expenses</div>
+        <div class="kpi-value">$5,060</div>
+        <div class="kpi-sub">Mgmt Fees: $854 • Utilities: $2,049<br>Approved Projects: $2,052 • Small Repairs: $105</div>
+      </div>
+      <div class="kpi kpi-amber">
+        <div class="kpi-label">Outstanding Expenses (Approved, Not Yet Billed)</div>
+        <div class="kpi-value">$0</div>
+        <div class="kpi-sub">Apr New: $0 • Prior Months: $0</div>
+      </div>
+    </section>
+    <section class="card">
+      <div class="card-header"><h2>Approved Projects</h2></div>
+      <table>
+        <thead><tr><th>Initiated</th><th>Unit</th><th>Scope</th><th>Status</th><th class="num">Est. Total</th></tr></thead>
+        <tbody>
+          <tr><td>Apr 2026</td><td><strong>K204</strong></td><td>Screen door, outlets/GFCI, bedroom fan</td><td><span class="badge badge-blue">Completed</span></td><td class="num">$1,372</td></tr>
+          <tr><td>Apr 2026</td><td><strong>Kaaha</strong></td><td>Power-wash exterior stairs</td><td><span class="badge badge-blue">Completed</span></td><td class="num">$681</td></tr>
+          <tr class="total-row"><td colspan="4"></td><td class="num">Total: $2,052</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="card">
+      <div class="card-header"><h2>Repairs and Maintenance</h2></div>
+      <table>
+        <thead><tr><th>Property</th><th>Summary of Work</th><th class="num">Net Cost</th></tr></thead>
+        <tbody>
+          <tr><td><strong>2738 Kaaha St.</strong></td><td>Common initial yard maintenance service (Mar)</td><td class="num">$105</td></tr>
+          <tr class="total-row"><td colspan="2"></td><td class="num">Total: $105</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="card"><div class="card-header"><h2>Vacancies</h2></div><p style="margin:0;font-size:13.5px;color:var(--muted);">No active vacancies recorded for April 2026.</p></section>
+  </div>
+</body>
+</html>

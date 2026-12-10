@@ -25,7 +25,7 @@
     }
 
     .container {
-      max-width: 720px;
+      max-width: 920px;
       margin: 0 auto;
     }
 
@@ -45,18 +45,24 @@
     }
 
     .report-list {
-      display: flex;
-      flex-direction: column;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-rows: repeat(4, auto);
+      grid-auto-flow: column;
       gap: 14px;
+    }
+
+    @media (max-width: 640px) {
+      .report-list { grid-template-columns: 1fr; grid-template-rows: auto; grid-auto-flow: row; }
     }
 
     .report-card {
       display: flex;
-      justify-content: space-between;
+      justify-content: center;
       align-items: center;
+      text-align: center;
       background: var(--surface);
-      border: 1px solid var(--border);
-      border-left: 5px solid var(--accent);
+      border: 1.5px solid #3b82f6;
       border-radius: 12px;
       padding: 20px 24px;
       text-decoration: none;
@@ -96,28 +102,86 @@
     </header>
 
     <div class="report-list">
-      <a class="report-card" href="Stakeholder_Summary_Nov_2026.html">
+      <div class="report-card" style="border: 1px solid #cbd5e1; opacity: 0.7; cursor: default;">
         <div>
-          <div class="report-title">November 2026</div>
-          <div class="report-sub">Monthly rent, net income, expenses, approved projects &amp; vacancies</div>
+          <div class="report-title" style="color: #64748b;">January 2026</div>
         </div>
-        <div class="arrow">→</div>
+      </div>
+
+      <a class="report-card" href="Stakeholder_Summary_Feb_2026.html">
+        <div>
+          <div class="report-title">February 2026</div>
+        </div>
+        <div class="arrow" style="display:none;">→</div>
+      </a>
+
+      <a class="report-card" href="Stakeholder_Summary_Mar_2026.html">
+        <div>
+          <div class="report-title">March 2026</div>
+        </div>
+        <div class="arrow" style="display:none;">→</div>
+      </a>
+
+      <a class="report-card" href="Stakeholder_Summary_Apr_2026.html">
+        <div>
+          <div class="report-title">April 2026</div>
+        </div>
+        <div class="arrow" style="display:none;">→</div>
+      </a>
+
+      <a class="report-card" href="Stakeholder_Summary_May_2026.html">
+        <div>
+          <div class="report-title">May 2026</div>
+        </div>
+        <div class="arrow" style="display:none;">→</div>
+      </a>
+
+      <a class="report-card" href="Stakeholder_Summary_Jun_2026.html">
+        <div>
+          <div class="report-title">June 2026</div>
+        </div>
+        <div class="arrow" style="display:none;">→</div>
+      </a>
+
+      <a class="report-card" href="Stakeholder_Summary_Jul_2026.html">
+        <div>
+          <div class="report-title">July 2026</div>
+        </div>
+        <div class="arrow" style="display:none;">→</div>
+      </a>
+
+      <a class="report-card" href="Stakeholder_Summary_Aug_2026.html">
+        <div>
+          <div class="report-title">August 2026</div>
+        </div>
+        <div class="arrow" style="display:none;">→</div>
+      </a>
+
+      <a class="report-card" href="Stakeholder_Summary_Sep_2026.html">
+        <div>
+          <div class="report-title">September 2026</div>
+        </div>
+        <div class="arrow" style="display:none;">→</div>
       </a>
 
       <a class="report-card" href="Stakeholder_Summary_Oct_2026.html">
         <div>
           <div class="report-title">October 2026</div>
-          <div class="report-sub">Monthly rent, net income, expenses, approved projects &amp; vacancies</div>
         </div>
-        <div class="arrow">→</div>
+        <div class="arrow" style="display:none;">→</div>
       </a>
 
-      <a class="report-card" href="Stakeholder_Summary_YTD_2026.html" style="border-left-color: #059669;">
+      <a class="report-card" href="Stakeholder_Summary_Nov_2026.html">
         <div>
-          <div class="report-title" style="color: #047857;">2026 YTD</div>
-          <div class="report-sub">Year-to-date performance (Feb–Nov 2026)</div>
+          <div class="report-title">November 2026</div>
         </div>
-        <div class="arrow" style="color: #047857;">→</div>
+        <div class="arrow" style="display:none;">→</div>
+      </a>
+
+      <a class="report-card" href="Stakeholder_Summary_YTD_2026.html" style="grid-row: 5; grid-column: 1 / -1; border-color: #059669; justify-content: center; text-align: center;">
+        <div>
+          <div class="report-title" style="color: #047857; font-size: 28px; margin-bottom: 0;">2026 YTD</div>
+        </div>
       </a>
     </div>
   </div>
