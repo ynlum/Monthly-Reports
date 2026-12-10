@@ -47,13 +47,11 @@
     .report-list {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
-      grid-template-rows: repeat(4, auto);
-      grid-auto-flow: column;
       gap: 14px;
     }
 
     @media (max-width: 640px) {
-      .report-list { grid-template-columns: 1fr; grid-template-rows: auto; grid-auto-flow: row; }
+      .report-list { grid-template-columns: 1fr; }
     }
 
     .report-card {
@@ -178,7 +176,7 @@
         <div class="arrow" style="display:none;">→</div>
       </a>
 
-      <a class="report-card" href="Stakeholder_Summary_YTD_2026.html" style="grid-row: 5; grid-column: 1 / -1; border-color: #059669; justify-content: center; text-align: center;">
+      <a class="report-card" href="Stakeholder_Summary_YTD_2026.html" style="grid-column: 1 / -1; border-color: #059669; justify-content: center; text-align: center;">
         <div>
           <div class="report-title" style="color: #047857; font-size: 28px; margin-bottom: 0;">2026 YTD</div>
         </div>
